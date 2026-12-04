@@ -150,7 +150,7 @@ reboot
 - Se il login dopo il downgrade non funziona (né `admin/admin` né Access Key), **ripetere il reset di fabbrica** prima di sospettare un brick.
 - Verificare **sempre** che la WAN sia scollegata prima di ogni downgrade: l'auto-aggiornamento di TIM è la causa più comune di downgrade "che non tengono".
 
-## Fonti e crediti
+## Alcuni link e forum utili
 
 - [hack-technicolor](https://github.com/hack-technicolor/hack-technicolor) — repository firmware e documentazione tecnica
 - [tch-exploit](https://github.com/seud0nym/tch-exploit) — tool BOOTP/TFTP
